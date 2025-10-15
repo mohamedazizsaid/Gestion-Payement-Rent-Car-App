@@ -1,0 +1,60 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/cial"
+    tools:context=".PaimentStripeActivity">
+
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@drawable/cial"
+        android:elevation="4dp"
+        app:titleTextColor="@color/dark_gray"
+        app:title="Pay With Stripe"
+        android:onClick="onBackIconClick"
+        app:navigationIcon="@drawable/arrow_back"
+        android:theme="@style/ThemeOverlay.AppCompat.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/card"/>
+
+
+    <com.stripe.android.view.CardMultilineWidget
+        android:id="@+id/card_multiline_widget"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="1dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/round_border"
+        android:paddingBottom="50dp"
+        android:minHeight="150dp" />
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/btn_pay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:paddingStart="40dp"
+        android:paddingEnd="32dp"
+        android:backgroundTint="#4BC4D7"
+        android:text="Pay"
+        android:textColor="#FFFF"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        />
+</LinearLayout>
+
